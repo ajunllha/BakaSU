@@ -35,7 +35,7 @@ static struct dynamic_manager_config dynamic_manager = {
 
 bool ksu_is_dynamic_manager_enabled(void)
 {
-    return dynamic_manager.is_set;
+    return false; /* EasySU: dynamic manager disabled, only pinned manager recognized */
 }
 
 apk_sign_key_t ksu_get_dynamic_manager_sign(void)

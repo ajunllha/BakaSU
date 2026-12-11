@@ -1,4 +1,4 @@
-package org.bakasu.bakasu.lint
+package com.kaer.ksunext.lint
 
 import com.android.tools.lint.client.api.UElementHandler
 import com.android.tools.lint.detector.api.Category

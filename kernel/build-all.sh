@@ -2,7 +2,7 @@
 set -e
 
 if [ -z "$1" ]; then
-    KMIS="android12-5.10 android13-5.10 android13-5.15 android14-5.15 android14-6.1 android15-6.6 android16-6.12 android17-6.18"
+    KMIS="android12-5.10 android13-5.10 android13-5.15 android14-5.15 android14-6.1 android16-6.12"
 else
     KMIS=$1
 fi
@@ -20,7 +20,7 @@ for kmi in $KMIS; do
     if ddk build "$kmi" \
         -e CONFIG_KSU=m \
         -e CONFIG_KSU_TRACEPOINT_HOOK=y \
-        -e CONFIG_KSU_MULTI_MANAGER_SUPPORT=y \
+        -e CONFIG_KSU_MULTI_MANAGER_SUPPORT=n \
         -- \
         "ODIR=$ODIR" \
         -C kernel; then

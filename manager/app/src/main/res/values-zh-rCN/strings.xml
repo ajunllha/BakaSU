@@ -686,4 +686,31 @@
     <string name="susfs_uid_filter_search">搜索应用</string>
     <string name="susfs_uid_filter_loading">正在加载应用…</string>
     <string name="local_network_permission_description">检查更新链接位于本地网络的模块需要申请本地网络权限。</string>
+    <string name="terminal">终端</string>
+    <string name="terminal_no_root">未获得 Root，当前为普通 Shell</string>
+    <string name="terminal_input_hint">输入命令</string>
+    <string name="terminal_clear">清屏</string>
+    <string name="terminal_restart">重启会话</string>
+    <string name="file_manager">文件</string>
+    <string name="file_no_root">未获得 Root，以普通权限浏览</string>
+    <string name="file_rename">重命名</string>
+    <string name="file_delete">删除</string>
+    <string name="file_chmod">权限 (chmod)</string>
+    <string name="file_info">属性</string>
+    <string name="file_info_detail">大小：%1$s
+权限：%2$s
+修改时间：%3$s</string>
+    <string name="file_edit">编辑</string>
+    <string name="file_save">保存</string>
+    <string name="file_new">新建</string>
+    <string name="file_name">名称</string>
+    <string name="file_new_file">文件</string>
+    <string name="file_new_folder">文件夹</string>
+    <string name="file_copy">复制</string>
+    <string name="file_move">移动</string>
+    <string name="file_paste">粘贴到这里</string>
+    <string name="run_script">执行脚本</string>
+    <string name="run_script_confirm">用 Root Shell 执行这个脚本？
+
+%1$s</string>
 </resources>

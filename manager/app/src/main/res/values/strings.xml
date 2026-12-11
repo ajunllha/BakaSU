@@ -691,4 +691,31 @@
     <string name="susfs_sus_path_uid_filter_description">Select apps that can see paths hidden by SUSFS. Other ordinary apps cannot see these paths. Only app UIDs 10000–19999 can be selected. Changes take effect immediately and are restored after reboot. Apps sharing a UID are affected together.</string>
     <string name="susfs_uid_filter_search">Search apps</string>
     <string name="susfs_uid_filter_loading">Loading apps…</string>
+    <string name="terminal">Terminal</string>
+    <string name="terminal_no_root">Root not available, using plain shell</string>
+    <string name="terminal_input_hint">Type a command</string>
+    <string name="terminal_clear">Clear</string>
+    <string name="terminal_restart">Restart session</string>
+    <string name="file_manager">Files</string>
+    <string name="file_no_root">Root not available, browsing with plain permissions</string>
+    <string name="file_rename">Rename</string>
+    <string name="file_delete">Delete</string>
+    <string name="file_chmod">Permissions (chmod)</string>
+    <string name="file_info">Properties</string>
+    <string name="file_info_detail">Size: %1$s
+Permissions: %2$s
+Modified: %3$s</string>
+    <string name="file_edit">Edit</string>
+    <string name="file_save">Save</string>
+    <string name="file_new">New</string>
+    <string name="file_name">Name</string>
+    <string name="file_new_file">File</string>
+    <string name="file_new_folder">Folder</string>
+    <string name="file_copy">Copy</string>
+    <string name="file_move">Move</string>
+    <string name="file_paste">Paste here</string>
+    <string name="run_script">Run script</string>
+    <string name="run_script_confirm">Run this script with root shell?
+
+%1$s</string>
 </resources>
