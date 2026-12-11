@@ -3,4 +3,7 @@
     <color name="white">#FFFFFF</color>
     <color name="ic_launcher_foreground">#5B4A8A</color>
     <color name="ic_launcher_background">#FFB29BC9</color>
+    <color name="ic_modules_background">#FFB29BC9</color>
+    <color name="ic_settings_background">#FFB29BC9</color>
+    <color name="ic_superuser_background">#FFB29BC9</color>
 </resources>

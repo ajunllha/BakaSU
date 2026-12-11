@@ -2,4 +2,7 @@
 <resources>
     <color name="ic_launcher_foreground">#74D4FF</color>
     <color name="ic_launcher_background">#024A70</color>
+    <color name="ic_modules_background">#024A70</color>
+    <color name="ic_settings_background">#024A70</color>
+    <color name="ic_superuser_background">#024A70</color>
 </resources>
