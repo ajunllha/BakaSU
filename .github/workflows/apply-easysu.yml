@@ -1,0 +1,20 @@
+name: Apply EasySU patch
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: kaer-custom
+      - name: Apply EasySU patch
+        run: |
+          git config user.name "kaer"
+          git config user.email "kaer@localhost"
+          git apply .easysu/easysu.patch
+          rm -rf .easysu
+          git add -A
+          git commit -m "EasySU: BakaSU port"
+          git push origin kaer-custom
